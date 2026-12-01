@@ -294,6 +294,10 @@ HEADER / ABOUT US ↓
 
 */
 
+section  {
+    padding: 0 32px;
+}
+
 
 header .row {
     display: flex;
@@ -381,14 +385,7 @@ header .row {
 }
 
 
-.header__img--wrapper  {
-    width: calc(100% - 40%);
-}
 
-.header__img  {
-    width: 100%;
-    max-width: 768px;
-}
 
 .header__blob  {
     position: absolute;
@@ -400,6 +397,26 @@ header .row {
     transform: matrix(1, 0, 0, 1, -163, 0);
 
 }
+
+.header__img--wrapper  {
+    width: calc(100% - 40%);
+}
+
+.header__img  {
+    width: 100%;
+    max-width: 768px;
+}
+
+.header__email--input::placeholder  {
+    font-weight: 500;
+    color: rgb(158, 170, 189);
+}
+
+header  {
+    position: relative;
+}
+
+
 
 
 /* 
@@ -1370,7 +1387,7 @@ MOBILE RESPONSIVENESS ↓
     header .row {
         align-items: flex-end;
     }
-}
+
 
 .steps__grid  {
     height: 5rem;
@@ -1384,7 +1401,7 @@ h1 {
     line-height: 1.25;
 }
 
-header__description--para  {
+.header__description--para  {
     font-size: 16px;
 }
 
@@ -1392,7 +1409,7 @@ header__description--para  {
     padding-right: 64px;
 }
 
-.heading__img--wrapper  {
+.header__img--wrapper  {
     display: flex;
     justify-content: flex-end;
 }
@@ -1416,6 +1433,8 @@ header__description--para  {
 
 .testimonials__description  {
     width: calc(100% - 40%);
+}
+
 }
 
 
